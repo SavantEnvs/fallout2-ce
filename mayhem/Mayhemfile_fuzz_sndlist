@@ -1,0 +1,9 @@
+project: savantenvs/fallout2-ce
+target: fuzz_sndlist
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_sndlist/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_sndlist
+    libfuzzer: true
+    timeout: 5
